@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="container">
+    <h1>Контактна форма</h1>
+
+    <div class="progress">
+        <div id="progress-bar"></div>
+    </div>
+
+    <form id="contactForm" novalidate>
+        
+        <div class="field">
+            <input type="text" id="name" required>
+            <label>Ім'я</label>
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <input type="email" id="email" required>
+            <label>Email</label>
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <input type="tel" id="phone" required>
+            <label>Телефон</label>
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <select id="topic" required>
+                <option value="">Оберіть тему</option>
+                <option>Питання</option>
+                <option>Підтримка</option>
+                <option>Співпраця</option>
+            </select>
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <textarea id="message" maxlength="500"></textarea>
+            <label>Повідомлення</label>
+            <div class="counter">0 / 500</div>
+            <small class="error"></small>
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>
+            Відправити
+        </button>
+
+        <p id="successMessage" class="hidden">Успішно відправлено!</p>
+
+    </form>
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
